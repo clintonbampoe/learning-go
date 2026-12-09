@@ -18,6 +18,9 @@ behaves.
 | ch3 | Composite types |
 | ch4 | Blocks, Shadows & Control Structures | 
 | ch5 | Functions | 
+| ch6 | Pointers |
+| ch7 | Types, methods and interfaces |
+| ch8 | Errors |
 
 
 New chapters are going to be added as I progress through the book.
